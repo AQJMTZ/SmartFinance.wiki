@@ -1,0 +1,1 @@
+El usuario debe ser capaz de ingresar sus credenciales para darle acceso al sistema, de estar registrado se le dará acceso, de lo contrario se le negara y el sistema desplegará un mensaje de error de que el usuario no existe o sus credenciales están incorrectas.
