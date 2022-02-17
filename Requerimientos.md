@@ -4,6 +4,11 @@ En esta página se definen todos los requerimientos que se necesitan para el bue
 
 ## Iniciar Sesión
 El usuario debe ser capaz de ingresar sus credenciales para darle acceso al sistema, de estar registrado se le dará acceso, de lo contrario se le negara y el sistema desplegará un mensaje de error de que el usuario no existe o sus credenciales están incorrectas.
+Actores: Usuario registrado en la aplicacion.
+Flujo Normal:
+1. El actor ingresa sus credenciales en los campos correspondientes, usuario y contraseña.
+2. El sistema verifica que las informacion es correcta.
+3.
 
 
 ## Cerrar Sesión 
