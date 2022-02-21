@@ -1,1 +1,0 @@
-El usuario debe de poder registrar sus ingresos con una categoria, una breve descripcion (opcional) y fecha.
