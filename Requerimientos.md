@@ -19,3 +19,6 @@ El usuario cierra su sesión activa en la aplicación, el sistema debe de cerrar
 
 ## Registrar límite
 El usuario registrará un estimado de lo que quiere gastar como límite, una vez que se empieza a acercar a dicho límite la aplicación desplegará una alerta avisando al usuario que se acerca a su limite establecido, si dicho limite se llega o lo sobrepasa la aplicación desplegará un mensaje de advertencia donde se estipula "Has rebasado tu límite definido, se mas cuidadoso con tus gastos"
+
+## Registrar ingresos
+El usuario debe de poder registrar sus ingresos con una categoria, una breve descripcion (opcional) y fecha.
