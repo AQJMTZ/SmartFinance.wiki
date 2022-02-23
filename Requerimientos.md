@@ -47,6 +47,7 @@ La aplicacion genera una tabla para dar una retroalimentacion visual de los gast
 
 ## Registrar egresos
 
-## Registrar ingresos 
+## Registrar ahorro ideal por mes
+El usuario registrara un monto a cumplir como meta a fin de mes.
 
 
