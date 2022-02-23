@@ -22,3 +22,13 @@ El usuario registrará un estimado de lo que quiere gastar como límite, una vez
 
 ## Registrar ingresos
 El usuario debe de poder registrar sus ingresos con una categoria, una breve descripcion (opcional) y fecha.
+
+## Definir plan de gastos 
+
+## Generar tabla de consumos
+
+## Registrar egresos
+
+## Registrar ingresos 
+
+
