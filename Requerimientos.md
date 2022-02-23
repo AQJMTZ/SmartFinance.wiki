@@ -37,7 +37,13 @@ Flujo normal
 
 
 ## Registrar ingresos
-El usuario debe de poder registrar sus ingresos con una categoria, una breve descripcion (opcional) y fecha.
+El usuario debe de registrar sus ingresos con una categoria, una breve descripcion (opcional) y fecha.
+
+Flujo normal
+1. El sistema le pide al usuario que ingrese el monto de sus ingresos.
+2. El usuario ingresa el monto.
+3. El usuario guarda el monto.
+4. El sistema guarda el monto ingresado.
 
 ## Definir plan de gastos 
 El usuario define un plan para llevar un registro de los gastos que hace por dia.
