@@ -1,1 +1,0 @@
-Smart Finance es una aplicacion pensada para todo aquel que quiera tener un mejor control de sus gastos y generar un ahorro mas estructurado, con las diferentes herramientas que esta ofrece para poder ayudar a todo usuario.
