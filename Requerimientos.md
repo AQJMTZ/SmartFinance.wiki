@@ -1,4 +1,3 @@
-Welcome to the SmartFinance wiki!
 En esta página se definen todos los requerimientos que se necesitan para el buen funcionamiento de nuestra appi.
 
 
@@ -9,7 +8,8 @@ Actores: Usuario registrado en la aplicacion.
 Flujo Normal:
 1. El actor ingresa sus credenciales en los campos correspondientes, usuario y contraseña.
 2. El sistema verifica que las informacion es correcta.
-3.
+3. El sistema da acceso a la aplicacion.
+4.- El usuario es redirigido a la pagina de inicio.
 
 
 ## Cerrar Sesión 
