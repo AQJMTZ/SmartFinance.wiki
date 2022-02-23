@@ -48,12 +48,36 @@ Flujo normal
 ## Definir plan de gastos 
 El usuario define un plan para llevar un registro de los gastos que hace por dia.
 
+Flujo normal
+1. El sistema le pide al usuario que ingrese un egreso a registrar.
+2. El usuario lo registra.
+3. El sistema le pregunta al usuario si desea registrar otro egreso.
+4. Si el usuario desea registrar otro egreso, vuelve al paso 1.
+5. El sistema guarda el plan de gastos.
+
 ## Generar tabla de consumos
 La aplicacion genera una tabla para dar una retroalimentacion visual de los gastos e ingresos que se registraron dentro de la aplicacion. 
 
+Flujo normal
+1. El usuario le pide al sistema la tabla de consumos.
+2. El sistema muestra la tabla de consumos.
+
 ## Registrar egresos
+El usuario debe de registrar sus egresos con una categoria, una breve descripcion (opcional) y fecha.
+
+Flujo normal
+1. El sistema le pide al usuario que ingrese el monto de sus egresos.
+2. El usuario ingresa el monto.
+3. El usuario guarda el monto.
+4. El sistema guarda el monto ingresado.
 
 ## Registrar ahorro ideal por mes
 El usuario registrara un monto a cumplir como meta a fin de mes.
+
+Flujo normal
+1. El sistema le pide al asuario que ingrese el monto ideal a ahorrar.
+2. El usuario ingresa el monto.
+3. El usuario guarda el monto.
+4. El sistema guarda el monto.
 
 
